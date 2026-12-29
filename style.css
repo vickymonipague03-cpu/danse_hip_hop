@@ -1,0 +1,61 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: black;
+    color: whitesmoke;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* En-tête et titre principal */
+header, h1 {
+    background: linear-gradient(135deg, orangered, orange);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Menu de navigation */
+nav {
+    background-color: darkslagray;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 2px solid orangered;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Contenu principal */
+main, section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: dimgray;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(black);
+}
+
+h2, h3 {
+    color: orange;
+    border-left: 4px solid orangered;
+    padding-left: 10px;
+}
+
+ul {
+    background-color: gray;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
