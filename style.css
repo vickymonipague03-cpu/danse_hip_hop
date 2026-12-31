@@ -1,7 +1,7 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: black;
-    color: whitesmoke;
+    color: white;
     line-height: 1.6;
     margin: 0;
     padding: 0;
@@ -30,22 +30,31 @@ nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    margin: 0 15px;
-    text-transform: uppercase;
+    padding: 8px 15px;
+    border: 2px solid transparent;
+    border-radius: 5px;
 }
 
 nav a:hover {
-    color: orange;
+    border-color: gold;
+    color: gold;
 }
 
 /* Contenu principal */
-main, section {
-    max-width: 850px;
+main {
+    max-width: 900px;
     margin: 30px auto;
-    padding: 25px;
+    padding: 20px;
     background-color: dimgray;
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(black);
+    border: 2px solid silver;
+}
+section {
+    background-color: black;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid gold;
+    border-radius: 5px;
 }
 
 h2, h3 {
@@ -58,4 +67,11 @@ ul {
     background-color: gray;
     padding: 20px 40px;
     border-radius: 8px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: darkred;
+    border-top: 4px solid gold;
+    margin-top: 40px;
 }
