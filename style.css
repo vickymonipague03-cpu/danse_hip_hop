@@ -8,7 +8,7 @@ body {
 }
 
 /* En-tête et titre principal */
-header, h1 {
+header {
     background: linear-gradient(135deg, orangered, orange);
     color: white;
     text-align: center;
@@ -19,11 +19,12 @@ header, h1 {
 }
 
 /* Menu de navigation */
-nav {
-    background-color: darkslagray;
-    text-align: center;
-    padding: 15px;
-    border-bottom: 2px solid orangered;
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
 nav a {
@@ -45,7 +46,7 @@ main {
     max-width: 900px;
     margin: 30px auto;
     padding: 20px;
-    background-color: dimgray;
+    background-color: black;
     border-radius: 10px;
     border: 2px solid silver;
 }
@@ -64,7 +65,7 @@ h2, h3 {
 }
 
 ul {
-    background-color: gray;
+    background-color: black;
     padding: 20px 40px;
     border-radius: 8px;
 }
